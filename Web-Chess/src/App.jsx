@@ -42,10 +42,10 @@ function App() {
             <h1 className="title">RAIKU<br />CHESS</h1>
             <div className="menu-buttons">
               <button className="glow-button" onClick={() => startGame('pvc')}>
-                <span className="btn-icon">🎮</span> Play vs Computer
+                Play vs Computer
               </button>
               <button className="glow-button glow-button--secondary" onClick={() => startGame('pvp')}>
-                <span className="btn-icon">👥</span> Play vs Player
+                Play vs Player
               </button>
             </div>
           </div>
