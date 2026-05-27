@@ -1,0 +1,240 @@
+#root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* ─── Layout ─────────────────────────────────────── */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  min-height: 100vh;
+  padding: 1rem 0;
+}
+
+.title {
+  font-family: 'Inter', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--neon-green);
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-top: -1.5rem;
+}
+
+.game-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ─── Main Menu ──────────────────────────────────── */
+.menu-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.menu-panel {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 350px;
+}
+
+.menu-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.menu-button {
+  background: #262626;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 1rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menu-button:hover {
+  background: #333333;
+  border-color: var(--neon-green);
+  color: var(--neon-green);
+}
+
+.menu-button .btn-icon {
+  font-size: 1.5rem;
+}
+
+.menu-button .btn-label { flex: 1; }
+
+.menu-button .btn-label span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+/* ─── Info Panel ─────────────────────────────────── */
+.info-panel {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  min-width: 250px;
+  text-align: left;
+}
+
+.panel-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.mode-badge {
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: #262626;
+  color: var(--neon-green);
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.turn-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.turn-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.turn-dot.w {
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.turn-dot.b {
+  background: #000;
+  border: 1px solid #555;
+}
+
+/* ─── Status Badges ──────────────────────────────── */
+.status-badge {
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+  background: #262626;
+  border: 1px solid var(--border-color);
+}
+
+.status-badge.check {
+  color: #ff4d4d;
+  border-color: #ff4d4d;
+}
+
+.status-badge.checkmate,
+.status-badge.gameover {
+  background: #ff4d4d;
+  color: #fff;
+  border-color: #ff4d4d;
+}
+
+.status-badge.draw {
+  color: #ffcc00;
+  border-color: #ffcc00;
+}
+
+/* ─── Bot Thinking ───────────────────────────────── */
+.bot-thinking {
+  padding: 0.8rem;
+  border-radius: 4px;
+  background: #262626;
+  color: var(--neon-green);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+/* ─── Buttons ────────────────────────────────────── */
+.reset-button {
+  background: var(--neon-green);
+  color: #000;
+  border: 1px solid var(--neon-green);
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.reset-button:hover {
+  background: var(--neon-green-dim);
+  border-color: var(--neon-green-dim);
+}
+
+.back-button {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  padding: 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+}
+
+.back-button:hover {
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+  background: #262626;
+}
+
+/* ─── Divider ────────────────────────────────────── */
+.panel-divider {
+  height: 1px;
+  background: var(--border-color);
+}
+
+/* ─── Responsive ─────────────────────────────────── */
+@media (max-width: 800px) {
+  .game-layout { flex-direction: column; align-items: center; }
+  .info-panel { min-width: 100%; width: 100%; }
+}
