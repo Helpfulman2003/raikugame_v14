@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import './App.css';
 import { useChessGame } from './hooks/useChessGame';
 import ChessBoard from './components/ChessBoard';
+import SpaceDust from './components/SpaceDust';
 import { getBestMove } from './utils/chessAI';
 
 function App() {
@@ -34,26 +35,19 @@ function App() {
   if (gameMode === 'menu') {
     return (
       <div className="app-container">
+        <SpaceDust />
+        <div className="bg-logo" />
         <div className="menu-screen">
-          <h1 className="title">Raiku Chess</h1>
-          <p className="subtitle">Select your battle mode</p>
-
           <div className="menu-panel glass-panel">
-            <p className="menu-title">Game Mode</p>
-
-            <button className="menu-button" onClick={() => startGame('pvc')}>
-              <span className="btn-label">
-                Player vs Computer
-                <span>Challenge the AI engine</span>
-              </span>
-            </button>
-
-            <button className="menu-button" onClick={() => startGame('pvp')}>
-              <span className="btn-label">
-                Player vs Player
-                <span>Local 1v1</span>
-              </span>
-            </button>
+            <h1 className="title">RAIKU<br />CHESS</h1>
+            <div className="menu-buttons">
+              <button className="glow-button" onClick={() => startGame('pvc')}>
+                <span className="btn-icon">🎮</span> Play vs Computer
+              </button>
+              <button className="glow-button glow-button--secondary" onClick={() => startGame('pvp')}>
+                <span className="btn-icon">👥</span> Play vs Player
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -66,6 +60,8 @@ function App() {
 
   return (
     <div className="app-container">
+      <SpaceDust />
+      <div className="bg-logo" />
       <h1 className="title">Raiku Chess</h1>
 
       <div className="game-layout">

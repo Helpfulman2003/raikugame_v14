@@ -17,7 +17,9 @@
   -webkit-font-smoothing: antialiased;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -27,10 +29,28 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
-  background-color: var(--dark-bg);
+  overflow: hidden;
+  background-color: #0a0a0a;
+  background-image:
+    repeating-linear-gradient(to right, transparent 0 100px, rgba(191, 255, 0, 0.12) 100px 101px),
+    repeating-linear-gradient(to bottom, transparent 0 100px, rgba(191, 255, 0, 0.12) 100px 101px);
 }
 
-h1, h2, h3, p { margin: 0; }
+/* Vignette — above SpaceDust(-2) and bg-logo(-3), below normal content(0) */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 30%, #050505 80%);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
 
 button {
   border-radius: 6px;
